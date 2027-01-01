@@ -1,6 +1,6 @@
 <h1 align="center">Terreverte Resources</h1>
 
-<p align="center">CPU, RAM, GPU and disk in rings for the KDE Plasma 6 desktop.</p>
+<p align="center">CPU, RAM, GPU and disk in big numbers for the KDE Plasma 6 desktop.</p>
 
 <p align="center">
   <img alt="KDE Plasma 6" src="https://img.shields.io/badge/KDE_Plasma-6-8f9f5c?style=flat-square&logo=kde&logoColor=white">
@@ -8,11 +8,10 @@
 </p>
 
 <p align="center">
-  <img src="screenshots/resources.gif" width="520" alt="The rings and the graph moving while the computer works">
+  <img src="screenshots/resources.png" width="424" alt="CPU, RAM, GPU and disk, each with its number and a thin bar">
 </p>
 
-- **Rings** for CPU, RAM, GPU and disk, with temperatures. They turn yellow and red when it gets serious.
-- **A graph** of the last minute, the app using the most RAM and the network speed.
+- **A number and a bar** for CPU, RAM, GPU and disk, with temperatures. The bar turns yellow and red when it gets serious.
 - **Click** it to open System Monitor.
 - It pauses when a maximized window covers the desktop.
 - An NVIDIA GPU is only read while the computer is plugged in: reading it all the time keeps it from powering off and drains the battery. On battery it shows the other GPU.
@@ -27,6 +26,8 @@
 To move it or resize it: right-click the desktop → Enter Edit Mode.
 
 The interface is in English, with a Spanish translation. To add a language, copy `po/es.po` to `po/<code>.po` and translate it.
+
+The big numbers use [Outfit](https://github.com/Outfitio/Outfit-Fonts), by the Outfit Project Authors (SIL Open Font License 1.1): only its medium weight. The license is next to the font.
 
 ## More from Terreverte
 
